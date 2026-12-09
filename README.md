@@ -1,5 +1,10 @@
 # graft-ci
 
+> **Retired (2026-12).** This was graft v0's central dependency-update service. Its Forgejo
+> workflow is removed: it had not passed since 2026-01-26, and graft's successor, tuteur, does
+> this job in each consumer's own `tuteur-upgrade` workflow. The rest of this repository is kept
+> as a record.
+
 Central CI/CD service for Graft dependency automation.
 
 ## Quick Start
